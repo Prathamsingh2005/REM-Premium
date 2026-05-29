@@ -1,0 +1,1968 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--
+    - primary meta tags
+  -->
+  <title>REM — Premium Clothing, Watches & Perfume</title>
+  <meta name="title" content="REM — Premium Clothing, Watches & Perfume">
+  <meta name="description"
+    content="REM — Premium & Luxury. Shop clothing, watches, and perfume collections online.">
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logorem.png" type="image/png">
+
+  <!-- 
+   - css link
+  -->
+  <link href="./dist/style.css" rel="stylesheet">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!--
+    - material icon link
+  -->
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=close,menu,shopping_cart_checkout&display=block" />
+
+  <!-- 
+    - script link
+  -->
+  <script src="./assets/js/script.js" defer></script>
+
+</head>
+
+<body class="bg-papaya_whip text-jet font-secondary">
+
+  <!-- 
+    - #Header
+  -->
+
+  <header class="header" data-header>
+    <div class="container relative flex justify-between items-center px-3 py-5 mx-auto">
+      <a href="#home" class="logo" aria-label="REM home">
+        <span class="brand-wordmark">REM</span>
+        <span class="brand-tagline">Premium Luxury</span>
+      </a>
+
+      <nav class="navbar" data-navbar>
+        <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+          <span class="material-symbols-rounded" aria-hidden="true">
+            close
+          </span>
+        </button>
+
+        <ul>
+          <li>
+            <a href="#home" class="navbar-link">Home</a>
+          </li>
+
+          <li>
+            <button class="navbar-link flex items-center gap-2 min-w-full" aria-label="shop" data-dropdown-toggler>
+              Shop
+
+              <ion-icon name="caret-forward-outline" aria-hidden="true" class="duration-200"></ion-icon>
+            </button>
+
+            <div class="dropdown" data-dropdown>
+              <div class="dropdown-content">
+                <a href="#latest" class="pt-2" data-filter-link data-filter="all">All Products</a>
+                <a href="#latest" class="" data-filter-link data-filter="perfume">Perfumes</a>
+                <a href="#latest" class="" data-filter-link data-filter="watches">Watches</a>
+                <a href="#latest" class="" data-filter-link data-filter="clothing">Clothing</a>
+                <a href="#latest" class="" data-filter-link data-filter="accessories">Accessories</a>
+                <a href="#latest" class="pb-2" data-filter-link data-filter="sale">SALE</a>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <a href="#gallery" class="navbar-link">Gallery</a>
+          </li>
+
+          <li>
+            <a href="#blog" class="navbar-link">Blog</a>
+          </li>
+
+          <li>
+            <a href="#latest" class="navbar-link">Latest</a>
+          </li>
+
+          <li>
+            <a href="#checkout" class="navbar-link">Checkout</a>
+          </li>
+
+          <li>
+            <a href="#info" class="navbar-link">Info</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-toggler" aria-label="cart toggler" data-cart-toggler>
+          <span class="material-symbols-rounded text-papaya_whip" aria-hidden="true">
+            shopping_cart_checkout
+          </span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </button>
+
+        <div class="relative">
+          <div class="cart-modal" data-cart-modal>
+            <div class="cart-modal-head">
+              <h3 class="text-caf_noir font-bold text-sm uppercase tracking-widest">Your Cart</h3>
+              <button type="button" class="cart-close-btn" data-cart-close aria-label="Close cart">
+                <span class="material-symbols-rounded" aria-hidden="true">close</span>
+              </button>
+            </div>
+
+            <ul data-cart-list class="cart-list"></ul>
+
+            <p data-cart-empty class="cart-empty">Your cart is empty. Add items from the shop.</p>
+
+            <div data-cart-summary class="cart-summary">
+              <p class="cart-total-row">
+                <span>Total</span>
+                <strong data-cart-total>$0.00</strong>
+              </p>
+              <div class="cart-actions">
+                <button type="button" class="btn btn-gold py-3 px-4 w-full" data-checkout-btn>
+                  Checkout
+                </button>
+                <button type="button" class="btn btn-text py-3 px-4 w-full" data-cart-continue>
+                  Continue Shopping
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="h-10 w-10 grid place-items-center md:hidden" aria-label="toggle menu" data-nav-toggler>
+          <span class="material-symbols-rounded text-papaya_whip" aria-hidden="true">
+            menu
+          </span>
+        </button>
+      </div>
+
+      <div class="overlay" data-overlay data-nav-toggler></div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 
+      - #Hero
+    -->
+    <section class="hero" id="home">
+      <div class="container mx-auto px-3 pb-16 sm:px-7 md:py-20">
+        <div class="hero-content relative z-10">
+          <p class="hero-eyebrow text-butterscotch_light uppercase font-bold text-center md:text-lg lg:text-start">
+            REM Clothing Atelier
+          </p>
+
+          <h1
+            class="text-white font-primary font-bold text-5xl text-center mt-4 sm:text-6xl md:text-7xl lg:text-start lg:text-[72px] xl:text-8xl leading-tight">
+            Luxury Clothing<br class="hidden lg:block"> For Modern Days
+          </h1>
+
+          <p class="text-papaya_whip/90 text-center text-base mt-5 max-w-xl mx-auto lg:mx-0 lg:text-start lg:text-lg">
+            Premium co-ords, tailored essentials, and refined details crafted for an elevated wardrobe.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-3 mt-8 lg:justify-start">
+            <a href="#latest" class="btn btn-gold py-3 px-10 xxl:text-lg" aria-label="shop clothing collection" data-filter-link data-filter="clothing">
+              Shop Clothing
+            </a>
+            <a href="#gallery" class="btn btn-outline-gold py-3 px-8" aria-label="view gallery">
+              View Gallery
+            </a>
+          </div>
+
+          <div class="hero-trust mt-16 lg:mt-20">
+            <p class="text-white/80 text-xs uppercase tracking-[0.3em] mb-4 text-center lg:text-start">Our Collections</p>
+
+            <ul class="brand-list flex items-center gap-3 overflow-x-auto snap-x snap-mandatory pb-2 lg:flex-wrap lg:overflow-visible">
+              <li><a href="#latest" class="brand-list-item" data-filter-link data-filter="clothing">Clothing</a></li>
+              <li><a href="#latest" class="brand-list-item" data-filter-link data-filter="watches">Watches</a></li>
+              <li><a href="#latest" class="brand-list-item" data-filter-link data-filter="perfume">Perfume</a></li>
+              <li class="brand-list-item brand-list-item--accent">REM</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+      - #Product showcase
+    -->
+
+    <div
+      class="bg-papaya_whip relative sm:before:absolute sm:before:bottom-0 sm:before:left-2/4 sm:before:-translate-x-2/4 sm:before:rounded-full sm:before:w-[92%] sm:before:h-[100%] sm:before:-z-10 sm:before:shadow-[0_0_50px_25px_#00000038]">
+      <div class="container mx-auto px-3 py-10 sm:px-7 md:px-10 xl:px-14 xxl:px-20">
+        <div class="mx-auto grid gap-3 sm:grid-cols-2 sm:grid-rows-2 lg:grid-cols-3 xl:gap-5">
+
+          <a href="#latest" class="card sm:row-span-2 md:min-h-[712px] lg:min-h-[600px] xxl:min-h-[600px]" data-filter-link data-filter="clothing"
+            style="background-image: url('./assets/images/maincloths.png')">
+            <p class="text-white text-2xl font-bold drop-shadow-lg">Clothing</p>
+            <p class="text-butterscotch_light text-lg font-semibold drop-shadow">420+ Styles</p>
+          </a>
+
+          <a href="#latest" class="card" data-filter-link data-filter="perfume" style="background-image: url('./assets/images/perfume1.png')">
+            <p class="text-white text-2xl font-bold drop-shadow-lg">Perfumes</p>
+            <p class="text-butterscotch_light text-lg font-semibold drop-shadow">180+ Fragrances</p>
+          </a>
+
+          <a href="#latest" class="card" data-filter-link data-filter="watches" style="background-image: url('./assets/images/watch1.png')">
+            <p class="text-white text-2xl font-bold drop-shadow-lg">Watches</p>
+            <p class="text-butterscotch_light text-lg font-semibold drop-shadow">95+ Timepieces</p>
+          </a>
+
+          <a href="#latest" class="card" data-filter-link data-filter="accessories" style="background-image: url('./assets/images/product-showcase-4.jpg')">
+            <p class="text-white text-2xl font-bold drop-shadow-lg">Accessories</p>
+            <p class="text-butterscotch_light text-lg font-semibold drop-shadow">240+ Pieces</p>
+          </a>
+
+          <a href="#latest" class="card" data-filter-link data-filter="sale" style="background-image: url('./assets/images/product-showcase-5.jpg')">
+            <p class="text-white text-2xl font-bold drop-shadow-lg">SALE</p>
+            <p class="text-butterscotch_light text-lg font-semibold drop-shadow">Up to 50% Off</p>
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+  <!-- 
+    - #Gallery
+  -->
+    <section id="gallery" class="bg-papaya_whip py-12 md:py-16">
+      <div class="container mx-auto px-3 sm:px-7 md:px-10 xl:px-14">
+        <h2 class="text-caf_noir font-primary font-bold text-5xl text-center mb-3 md:text-6xl">REM Lookbook</h2>
+        <p class="text-jet text-center text-lg max-w-2xl mx-auto mb-8">
+          Clothing, watches &amp; perfume — curated from our collection.
+        </p>
+        <ul class="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4 lg:gap-4">
+          <li class="rounded-lg overflow-hidden aspect-square">
+            <img src="./assets/images/slide-1.jpg" alt="REM clothing" class="img-cover w-full h-full object-cover hover:scale-105 duration-300" loading="lazy">
+          </li>
+          <li class="rounded-lg overflow-hidden aspect-square">
+            <img src="./assets/images/slide-2.jpg" alt="REM perfume" class="img-cover w-full h-full object-cover hover:scale-105 duration-300" loading="lazy">
+          </li>
+          <li class="rounded-lg overflow-hidden aspect-square">
+            <img src="./assets/images/watch2.png" alt="REM watch" class="img-cover w-full h-full object-cover hover:scale-105 duration-300" loading="lazy">
+          </li>
+          <li class="rounded-lg overflow-hidden aspect-square">
+            <img src="./assets/images/slide-4.jpg" alt="REM style" class="img-cover w-full h-full object-cover hover:scale-105 duration-300" loading="lazy">
+          </li>
+          <li class="rounded-lg overflow-hidden aspect-square">
+            <img src="./assets/images/cloth1.png" alt="REM apparel" class="img-cover w-full h-full object-cover hover:scale-105 duration-300" loading="lazy">
+          </li>
+          <li class="rounded-lg overflow-hidden aspect-square">
+            <img src="./assets/images/watch4.png" alt="REM timepiece" class="img-cover w-full h-full object-cover hover:scale-105 duration-300" loading="lazy">
+          </li>
+          <li class="rounded-lg overflow-hidden aspect-square">
+            <img src="./assets/images/container.png" alt="REM fashion" class="img-cover w-full h-full object-cover hover:scale-105 duration-300" loading="lazy">
+          </li>
+          <li class="rounded-lg overflow-hidden aspect-square col-span-2 sm:col-span-1">
+            <img src="./assets/images/purse&watch.png" alt="REM accessory" class="img-cover w-full h-full object-cover hover:scale-105 duration-300" loading="lazy">
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 
+      - #Product categories
+    -->
+
+    <section id="products">
+      <div
+        class="container mx-auto px-3 py-10 md:py-16 grid gap-6 sm:px-7 md:grid-cols-[0.8fr_1fr] md:items-center md:gap-0 lg:py-24 lg:grid-cols-[0.8fr_1fr] xl:grid-cols-[0.5fr_1fr] xl:py-20 xl:px-10">
+        <div class="md:mb-16">
+          <h1 class="text-caf_noir font-primary font-bold text-6xl text-center my-3 md:text-start lg:text-7xl">
+            Curated Collections
+          </h1>
+
+          <p class="text-jet text-center text-lg md:hidden">
+            Signature perfumes, precision watches, and premium apparel — handpicked for modern luxury.
+          </p>
+
+          <a href="#products"
+            class="btn bg-butterscotch_light py-3 px-10 mt-5 mx-auto hidden md:block md:mx-0 md:mt-10 lg:py-4 lg:mx-0"
+            aria-label="shop">
+            view products
+          </a>
+        </div>
+
+        <div class="grid gap-3 md:gap-5 lg:gap-10" data-slider-container>
+          <ul class="slider h-[450px] sm:max-w-[540px] sm:ms-5 md:max-w-full md:ms-0" data-slider>
+
+            <li class="slider-item group pb-6 space-y-5 w-64 rounded-lg">
+              <div class="relative overflow-hidden">
+                <figure class="img-holder rounded-lg h-80" style="--width: 265px; --height: 320px">
+                  <img src="./assets/images/slide-1.jpg" width="265" height="320" loading="lazy" alt="Silk evening dress"
+                    class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+                </figure>
+
+                <div
+                  class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                  <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                    <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </button>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-content space-y-2">
+                <div class="flex justify-between items-start">
+                  <p class="text-lg text-jet font-bold">Silk Evening Dress</p>
+
+                  <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$189</span>
+                </div>
+
+                <p class="product-detail">
+                  Tailored fit with fluid drape for evening occasions
+                </p>
+              </div>
+            </li>
+
+            <li class="slider-item group pb-6 space-y-5 w-64 rounded-lg">
+              <div class="relative overflow-hidden">
+                <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 384px">
+                  <img src="./assets/images/slide-2.jpg" width="256" height="384" loading="lazy" alt="Rose Elixir perfume"
+                    class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+                </figure>
+
+                <div
+                  class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                  <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                    <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </button>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-content space-y-2">
+                <div class="flex justify-between items-start">
+                  <p class="text-lg text-jet font-bold">Rose Elixir Parfum</p>
+
+                  <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$98</span>
+                </div>
+
+                <p class="product-detail">
+                  Floral top notes with warm amber base — 50ml
+                </p>
+              </div>
+            </li>
+
+            <li class="slider-item group pb-6 space-y-5 w-64 rounded-lg">
+              <div class="relative overflow-hidden">
+                <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 308px">
+                  <img src="./assets/images/watch5.png" width="256" height="308" loading="lazy" alt="Classic chronograph watch"
+                    class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+                </figure>
+
+                <div
+                  class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                  <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                    <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </button>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-content space-y-2">
+                <div class="flex justify-between items-start">
+                  <p class="text-lg text-jet font-bold">Classic Chronograph</p>
+
+                  <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$749</span>
+                </div>
+
+                <p class="product-detail">
+                  Sapphire crystal, stainless steel, Swiss movement
+                </p>
+              </div>
+            </li>
+
+            <li class="slider-item group pb-6 space-y-5 w-64 rounded-lg">
+              <div class="relative overflow-hidden">
+                <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 341px">
+                  <img src="./assets/images/slide-4.jpg" width="256" height="341" loading="lazy" alt="Linen blazer"
+                    class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+                </figure>
+
+                <div
+                  class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                  <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                    <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </button>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-content space-y-2">
+                <div class="flex justify-between items-start">
+                  <p class="text-lg text-jet font-bold">Linen Blazer</p>
+
+                  <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$145</span>
+                </div>
+
+                <p class="product-detail">
+                  Lightweight tailoring for day-to-evening wear
+                </p>
+              </div>
+            </li>
+
+            <li class="slider-item group pb-6 space-y-5 w-64 rounded-lg">
+              <div class="relative overflow-hidden">
+                <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 256px">
+                  <img src="./assets/images/slide-5.jpg" width="256" height="256" loading="lazy" alt="Amber Oud perfume"
+                    class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+                </figure>
+
+                <div
+                  class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                  <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                    <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </button>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-content space-y-2">
+                <div class="flex justify-between items-start">
+                  <p class="text-lg text-jet font-bold">Amber Oud Intense</p>
+
+                  <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$112</span>
+                </div>
+
+                <p class="product-detail">
+                  Deep oud with saffron — long-lasting unisex scent
+                </p>
+              </div>
+            </li>
+
+            <li class="slider-item group pb-6 space-y-5 w-64 rounded-lg">
+              <div class="relative overflow-hidden">
+                <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 342px">
+                  <img src="./assets/images/slide-6.jpg" width="256" height="342" loading="lazy" alt="Minimalist watch"
+                    class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+                </figure>
+
+                <div
+                  class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                  <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                    <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </button>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-content space-y-2">
+                <div class="flex justify-between items-start">
+                  <p class="text-lg text-jet font-bold">Minimalist Dial Watch</p>
+
+                  <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$520</span>
+                </div>
+
+                <p class="product-detail">
+                  Ultra-thin profile with Italian leather strap
+                </p>
+              </div>
+            </li>
+
+            <li class="slider-item group pb-6 space-y-5 w-64 rounded-lg">
+              <div class="relative overflow-hidden">
+                <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 368px">
+                  <img src="./assets/images/slide-7.jpg" width="256" height="368" loading="lazy" alt="Cashmere coat"
+                    class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+                </figure>
+
+                <div
+                  class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                  <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                    <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </button>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-content space-y-2">
+                <div class="flex justify-between items-start">
+                  <p class="text-lg text-jet font-bold">Cashmere Overcoat</p>
+
+                  <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$320</span>
+                </div>
+
+                <p class="product-detail">
+                  Double-breasted silhouette in pure cashmere blend
+                </p>
+              </div>
+            </li>
+
+            <li class="slider-item group pb-6 space-y-5 w-64 rounded-lg">
+              <div class="relative overflow-hidden">
+                <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 255px">
+                  <img src="./assets/images/perfume5.png" width="256" height="255" loading="lazy" alt="Citrus perfume"
+                    class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+                </figure>
+
+                <div
+                  class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                  <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                    <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </button>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-content space-y-2">
+                <div class="flex justify-between items-start">
+                  <p class="text-lg text-jet font-bold">Citrus Bergamot EDT</p>
+
+                  <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$79</span>
+                </div>
+
+                <p class="product-detail">
+                  Fresh citrus burst — perfect for daily wear
+                </p>
+              </div>
+            </li>
+
+            <li class="slider-item group pb-6 space-y-5 w-64 rounded-lg">
+              <div class="relative overflow-hidden">
+                <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 292px">
+                  <img src="./assets/images/watch2.png" width="256" height="292" loading="lazy" alt="Diver watch"
+                    class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+                </figure>
+
+                <div
+                  class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                  <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                    <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </button>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-content space-y-2">
+                <div class="flex justify-between items-start">
+                  <p class="text-lg text-jet font-bold">Heritage Diver 300m</p>
+
+                  <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$1,120</span>
+                </div>
+
+                <p class="product-detail">
+                  Water-resistant tool watch with ceramic bezel
+                </p>
+              </div>
+            </li>
+
+            <li class="slider-item group pb-6 space-y-5 w-64 rounded-lg">
+              <div class="relative overflow-hidden">
+                <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 256px">
+                  <img src="./assets/images/purse&watch.png" width="256" height="256" loading="lazy" alt="Luxury boutique"
+                    class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+                </figure>
+
+                <div
+                  class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                  <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                    <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </button>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+
+                  <a href="#" class="h-9 w-9 grid place-items-center">
+                    <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-content space-y-2">
+                <div class="flex justify-between items-start">
+                  <p class="text-lg text-jet font-bold">Boutique Gift Set</p>
+
+                  <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$249</span>
+                </div>
+
+                <p class="product-detail">
+                  Perfume + watch strap + silk scarf — limited edition
+                </p>
+              </div>
+            </li>
+
+          </ul>
+
+          <div class="flex items-center gap-3 mx-auto md:-order-1 md:mx-0 md:ms-auto">
+            <button class="arrow-button" aria-label="slide prev" data-prev-btn>
+              <ion-icon name="chevron-back-outline" aria-hidden="true" class="text-caf_noir font-bold"></ion-icon>
+            </button>
+
+            <button class="arrow-button" aria-label="slide prev" data-next-btn>
+              <ion-icon name="chevron-forward-outline" aria-hidden="true" class="text-caf_noir font-bold"></ion-icon>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+      - #Blog
+    -->
+
+    <section class="bg-caf_noir text-white relative overflow-hidden" id="blog">
+      <div
+        class="container mx-auto px-3 py-10 grid gap-10 relative z-[1] sm:gap-5 sm:grid-cols-2 sm:items-center sm:px-7 md:py-16 md:items-stretch lg:py-24 xl:py-20 xl:px-10">
+
+        <div class="md:grid md:content-between">
+          <div>
+            <h1 class="font-primary font-bold text-5xl mb-4 sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl">
+              The Art of <br> Modern Luxury
+            </h1>
+
+            <p class="text-lg italic mb-10 lg:max-w-md xl:text-2xl xl:max-w-lg">
+              Explore fragrance layering, watch craftsmanship, and seasonal style edits from REM editors.
+            </p>
+          </div>
+
+          <div>
+            <p class="font-bold sm:text-sm md:text-base">
+              New collection drops monthly <br>
+              REM Flagship — Mumbai &amp; Delhi
+            </p>
+
+            <a href="#latest" class="btn bg-butterscotch_light py-3 px-10 mt-5 cursor-pointer lg:mx-0 lg:py-4"
+              aria-label="read more">
+              Read more
+
+              <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+            </a>
+          </div>
+        </div>
+
+        <div class="editorial-visual">
+          <figure class="editorial-frame">
+            <img src="./assets/images/container.png" width="1792" height="1024" loading="lazy" alt="REM luxury clothing and accessories editorial"
+              class="img-cover duration-300 ease-linear hover:scale-[1.015]">
+          </figure>
+        </div>
+
+      </div>
+
+      <div class="absolute top-96 -left-2 opacity-10 text-butterscotch font-primary text-[120px] animate-bouncing sm:-left-16 select-none" aria-hidden="true">✦</div>
+    </section>
+
+    <!-- 
+      - #New arrival
+    -->
+    <section id="latest">
+      <div
+        class="container max-w-[550px] mx-auto px-3 py-10 md:py-16 md:max-w-[1000px] lg:py-24 lg:max-w-[1200px] xl:max-w-[1400px] xxl:max-w-[1600px]">
+
+        <p class="section-eyebrow">Signature Selection</p>
+        <h1 class="text-caf_noir font-primary font-bold text-6xl text-center my-3" data-filter-title>
+          New Arrivals
+        </h1>
+
+        <p class="text-jet text-center text-lg max-w-xl mx-auto md:text-lg" data-filter-description>
+          Fresh drops in perfumes, horology, and ready-to-wear — limited pieces, timeless appeal.
+        </p>
+
+        <div class="category-filter" aria-label="Filter products">
+          <button type="button" class="category-filter-btn active" data-filter-link data-filter="all">All</button>
+          <button type="button" class="category-filter-btn" data-filter-link data-filter="perfume">Perfume</button>
+          <button type="button" class="category-filter-btn" data-filter-link data-filter="watches">Watches</button>
+          <button type="button" class="category-filter-btn" data-filter-link data-filter="clothing">Clothing</button>
+          <button type="button" class="category-filter-btn" data-filter-link data-filter="accessories">Accessories</button>
+          <button type="button" class="category-filter-btn" data-filter-link data-filter="sale">Sale</button>
+        </div>
+
+        <p class="product-count" data-filter-count></p>
+
+        <ul
+          class="grid-list grid gap-3 mt-6 xs:grid-cols-2 md:grid-cols-3 md:max-w-[800px] md:mx-auto lg:grid-cols-5 lg:gap-4 lg:max-w-[1370px] xl:gap-5" data-product-grid>
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="clothing">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/cloth1.png" width="256" height="320" loading="lazy" alt="Merino wool coat"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Merino Wool Coat
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$265</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="perfume">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 324px;">
+                <img src="./assets/images/perfume1.png" width="256" height="324" loading="lazy" alt="Velvet Noir perfume"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Velvet Noir Parfum
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$135</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear xs:order-1 lg:order-none" data-category="watches">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 474px; --height: 569px;">
+                <img src="./assets/images/watch1.png" width="474" height="569" loading="lazy" alt="Gold dress watch"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Aurelia Gold Dress Watch
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$1,450</span>
+              </div>
+            </div>
+          </li>
+
+          <li
+            class="off-card relative bg-no-repeat rounded-md bg-center bg-cover overflow-hidden p-3 xs:col-span-2 xs:mb-6 md:mb-0 md:p-5 md:order-1 lg:order-none"
+            data-category="sale"
+            style="background-image: url('./assets/images/perfume2.png')">
+            <div class="bg-[#141b2ddb] text-white max-w-max ms-auto px-4 py-5 rounded-md relative z-10 md:px-5 md:py-6">
+              <div class="flex justify-center items-center gap-3 mb-5 md:mb-9">
+                <span class="font-primary font-bold text-5xl leading-[0] mb-2 md:text-[64px]">45%</span>
+
+                <span class="italic">Off</span>
+              </div>
+
+              <p class="text-center mb-1">Signature Perfume Collection</p>
+
+              <a href="#latest" data-filter-link data-filter="perfume"
+                class="font-primary font-semibold tracking-widest px-4 py-3 text-center border border-solid border-butterscotch">
+                See all products
+              </a>
+            </div>
+          </li>
+
+          <li
+            class="off-card relative bg-no-repeat rounded-md bg-center bg-cover overflow-hidden p-3 xs:col-span-2 xs:mb-6 md:mb-0 md:p-5 md:order-1 lg:order-none"
+            data-category="sale"
+            style="background-image: url('./assets/images/watch3.png')">
+            <div class="bg-[#141b2ddb] text-white max-w-max ms-auto px-4 py-5 rounded-md relative z-10 md:px-5 md:py-6">
+              <div class="flex justify-center items-center gap-3 mb-5 md:mb-9">
+                <span class="font-primary font-bold text-5xl leading-[0] mb-2 md:text-[64px]">30%</span>
+
+                <span class="italic">Off</span>
+              </div>
+
+              <p class="text-center mb-1">Premium Watch Selection</p>
+
+              <a href="#latest" data-filter-link data-filter="watches"
+                class="font-primary font-semibold tracking-widest px-4 py-3 text-center border border-solid border-butterscotch">
+                See all products
+              </a>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="watches">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/watch2.png" width="256" height="320" loading="lazy" alt="Vintage chronograph"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Heritage Chronograph
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$980</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="watches">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/watch3.png" width="256" height="320" loading="lazy" alt="Minimalist dial watch"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Minimalist Dial Watch
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$520</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="watches">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/watch4.png" width="256" height="320" loading="lazy" alt="Heritage diver watch"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Heritage Diver 300m
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$1,120</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="watches">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/watch5.png" width="256" height="320" loading="lazy" alt="Classic chronograph watch"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Classic Chronograph
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$749</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="perfume accessories">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/perfume2.png" width="256" height="320" loading="lazy" alt="Luxury perfume set"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Maison Discovery Set
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$165</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="accessories">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/purse&watch.png" width="256" height="320" loading="lazy" alt="Signature purse and watch set"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Signature Purse Set
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$245</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="accessories">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/container.png" width="256" height="320" loading="lazy" alt="Luxury accessories edit"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Atelier Accessory Edit
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$310</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="accessories">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/watch4.png" width="256" height="320" loading="lazy" alt="Dress watch accessory"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Gold Detail Timepiece
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$390</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="perfume">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/perfume3.png" width="256" height="320" loading="lazy" alt="Rose Elixir perfume"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Rose Elixir Parfum
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$98</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="perfume">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/perfume4.png" width="256" height="320" loading="lazy" alt="Amber Oud perfume"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Amber Oud Intense
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$112</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="perfume">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/perfume5.png" width="256" height="320" loading="lazy" alt="Citrus Bergamot perfume"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Citrus Bergamot EDT
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$79</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear xs:order-1 lg:order-none" data-category="clothing">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 256px;">
+                <img src="./assets/images/cloth2.png" width="256" height="256" loading="lazy" alt="Tailored suit"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Tailored Italian Suit
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$420</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="clothing">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/cloth3.png" width="256" height="320" loading="lazy" alt="Cashmere overcoat"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Cashmere Overcoat
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$320</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="clothing">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/cloth4.png" width="256" height="320" loading="lazy" alt="Linen blazer"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Linen Tailored Blazer
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$145</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="clothing">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/cloth5.png" width="256" height="320" loading="lazy" alt="Silk evening dress"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Silk Evening Dress
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$189</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="clothing">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/cloth6.png" width="256" height="320" loading="lazy" alt="Premium resort shirt"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Premium Resort Shirt
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$118</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="clothing">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/cloth7.png" width="256" height="320" loading="lazy" alt="Designer knit set"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Designer Knit Set
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$205</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear" data-category="clothing">
+            <div class="img-box relative overflow-hidden">
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/cloth8.png" width="256" height="320" loading="lazy" alt="Luxury evening ensemble"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start">
+                <p class="text-lg text-jet font-bold">
+                  Luxury Evening Ensemble
+                </p>
+
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$275</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear sale-product" data-category="sale">
+            <div class="img-box relative overflow-hidden">
+              <span class="sale-ribbon">35% Off</span>
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/cloth4.png" width="256" height="320" loading="lazy" alt="Sale linen blazer"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start gap-3">
+                <p class="text-lg text-jet font-bold">Linen Blazer Sale</p>
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$94</span>
+              </div>
+              <p class="product-detail"><span class="line-through">$145</span> limited atelier markdown</p>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear sale-product" data-category="sale">
+            <div class="img-box relative overflow-hidden">
+              <span class="sale-ribbon">40% Off</span>
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/perfume4.png" width="256" height="320" loading="lazy" alt="Sale amber oud perfume"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start gap-3">
+                <p class="text-lg text-jet font-bold">Amber Oud Sale</p>
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$67</span>
+              </div>
+              <p class="product-detail"><span class="line-through">$112</span> signature fragrance offer</p>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear sale-product" data-category="sale">
+            <div class="img-box relative overflow-hidden">
+              <span class="sale-ribbon">25% Off</span>
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/watch5.png" width="256" height="320" loading="lazy" alt="Sale classic chronograph watch"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start gap-3">
+                <p class="text-lg text-jet font-bold">Chronograph Sale</p>
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$562</span>
+              </div>
+              <p class="product-detail"><span class="line-through">$749</span> premium timepiece deal</p>
+            </div>
+          </li>
+
+          <li class="group pb-6 space-y-5 max-w-64 rounded-lg duration-75 ease-linear sale-product" data-category="sale">
+            <div class="img-box relative overflow-hidden">
+              <span class="sale-ribbon">30% Off</span>
+              <figure class="img-holder rounded-lg h-80" style="--width: 256px; --height: 320px;">
+                <img src="./assets/images/purse&watch.png" width="256" height="320" loading="lazy" alt="Sale accessory set"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div
+                class="bg-[#c6a75ecc] text-white px-3 py-1 absolute top-2/4 left-2/4 -translate-x-2/4 flex items-center opacity-0 duration-75 ease-linear group-hover:-translate-y-2/4 group-hover:opacity-100">
+                <button type="button" data-add-cart class="h-9 w-9 grid place-items-center" aria-label="Add to cart">
+                  <ion-icon name="bag-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </button>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="heart-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+
+                <a href="#" class="h-9 w-9 grid place-items-center">
+                  <ion-icon name="eye-outline" aria-hidden="true" class="text-[22px]"></ion-icon>
+                </a>
+              </div>
+            </div>
+
+            <div class="card-content space-y-2">
+              <div class="flex justify-between items-start gap-3">
+                <p class="text-lg text-jet font-bold">Accessory Set Sale</p>
+                <span class="bg-butterscotch px-2 py-1 text-sm text-papaya_whip font-bold">$171</span>
+              </div>
+              <p class="product-detail"><span class="line-through">$245</span> curated luxury set</p>
+            </div>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- 
+      - #Testimonials
+    -->
+
+    <section class="bg-caf_noir text-white" id="reviews">
+      <div class="container mx-auto px-3 py-10 sm:px-7 md:py-16 lg:py-24">
+        <h2 class="text-5xl font-primary mb-6 flex items-center gap-2 lg:text-6xl">
+          Customer
+          <span class="italic">Reviews</span>
+        </h2>
+
+        <div data-slider-container>
+          <ul class="slider min-h-[560px] mb-6 sm:min-h-[300px] md:min-h-[305px]" data-slider>
+            <li
+              class="slider-item testimonial-card bg-papaya_whip group rounded-md overflow-hidden min-w-[450px] sm:min-w-[580px] sm:max-w-[580px] sm:grid sm:grid-cols-[0.4fr_1fr] md:min-w-[756px]">
+              <figure class="img-holder h-64 sm:h-full" style="--width: 250px; --height: 210px;">
+                <img src="./assets/images/purchased-items-1.jpg" width="250" height="210" loading="lazy" alt="Evening gown"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div class="card-content px-4 py-5 md:px-5 md:py-8">
+                <div class="rating">
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                </div>
+
+                <h3 class="text-caf_noir text-lg uppercase font-semibold my-5">Love It!</h3>
+
+                <p class="text-jet text-sm mb-5 max-h-[80px] overflow-y-auto">
+                  “The silk evening gown fits like it was made for me. The fabric has this incredible weight and movement — I wore it to a gala and received compliments all night.”
+                </p>
+
+                <div class="pt-5 flex items-center gap-4 border-t border-solid border-[#1111111a]">
+                  <figure class="img-holder avatar" style="--width: 60px; --height: 60px;">
+                    <img src="./assets/images/avatar-1.png" width="60" height="60" alt="Emily T." class="img-cover">
+                  </figure>
+
+                  <div>
+                    <p class="text-caf_noir text-sm font-semibold mb-1">Emily T.</p>
+
+                    <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+                      <p class="text-jet text-xs font-semibold">Item purchased:</p>
+
+                      <a href="#latest" class="text-butterscotch text-xs font-semibold underline flex items-center gap-1">
+                        Silk Evening Gown
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li
+              class="slider-item testimonial-card bg-papaya_whip group rounded-md overflow-hidden min-w-[450px] sm:min-w-[580px] sm:max-w-[580px] sm:grid sm:grid-cols-[0.4fr_1fr] md:min-w-[756px]">
+              <figure class="img-holder h-64 sm:h-full" style="--width: 251px; --height: 210px;">
+                <img src="./assets/images/purchased-items-2.png" width="251" height="210" loading="lazy" alt="Luxury watch"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div class="card-content px-4 py-5 md:px-5 md:py-8">
+                <div class="rating">
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                </div>
+
+                <h3 class="text-caf_noir text-lg uppercase font-semibold my-5">Love It!</h3>
+
+                <p class="text-jet text-sm mb-5 max-h-[80px] overflow-y-auto">
+                  “The chronograph is stunning in person — the weight, the click of the bezel, the lume at night. Worth every rupee. Fast shipping and beautiful packaging too.”
+                </p>
+
+                <div class="pt-5 flex items-center gap-4 border-t border-solid border-[#1111111a]">
+                  <figure class="img-holder avatar" style="--width: 60px; --height: 60px;">
+                    <img src="./assets/images/avatar-2.png" width="60" height="60" alt="Hannah K." class="img-cover">
+                  </figure>
+
+                  <div>
+                    <p class="text-caf_noir text-sm font-semibold mb-1">Hannah K.</p>
+
+                    <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+                      <p class="text-jet text-xs font-semibold">Item purchased:</p>
+
+                      <a href="#latest" class="text-butterscotch text-xs font-semibold underline flex items-center gap-1">
+                        Classic Chronograph Watch
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li
+              class="slider-item testimonial-card bg-papaya_whip group rounded-md overflow-hidden min-w-[450px] sm:min-w-[580px] sm:max-w-[580px] sm:grid sm:grid-cols-[0.4fr_1fr] md:min-w-[756px]">
+              <figure class="img-holder h-64 sm:h-full" style="--width: 250px; --height: 210px;">
+                <img src="./assets/images/purchased-items-3.png" width="250" height="210" loading="lazy" alt="Perfume bottle"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div class="card-content px-4 py-5 md:px-5 md:py-8">
+                <div class="rating">
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                </div>
+
+                <h3 class="text-caf_noir text-lg uppercase font-semibold my-5">Love It!</h3>
+
+                <p class="text-jet text-sm mb-5 max-h-[80px] overflow-y-auto">
+                  “Rose Elixir lasts all day on my skin without being overpowering. I get asked what I’m wearing constantly. REM’s perfume quality rivals boutiques I’ve tried in Paris.”
+                </p>
+
+                <div class="pt-5 flex items-center gap-4 border-t border-solid border-[#1111111a]">
+                  <figure class="img-holder avatar" style="--width: 60px; --height: 60px;">
+                    <img src="./assets/images/avatar-3.png" width="60" height="60" alt="Ethan V." class="img-cover">
+                  </figure>
+
+                  <div>
+                    <p class="text-caf_noir text-sm font-semibold mb-1">Ethan V.</p>
+
+                    <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+                      <p class="text-jet text-xs font-semibold">Item purchased:</p>
+
+                      <a href="#latest" class="text-butterscotch text-xs font-semibold underline flex items-center gap-1">
+                        Rose Elixir Parfum
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li
+              class="slider-item testimonial-card bg-papaya_whip group rounded-md overflow-hidden min-w-[450px] sm:min-w-[580px] sm:max-w-[580px] sm:grid sm:grid-cols-[0.4fr_1fr] md:min-w-[756px]">
+              <figure class="img-holder h-64 sm:h-full" style="--width: 562px; --height: 678px;">
+                <img src="./assets/images/purchased-items-4.png" width="562" height="678" loading="lazy" alt="Designer blazer"
+                  class="img-cover duration-[0.5s] ease-linear group-hover:scale-105">
+              </figure>
+
+              <div class="card-content px-4 py-5 md:px-5 md:py-8">
+                <div class="rating">
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                  <ion-icon name="star" aria-hidden="true" class="text-butterscotch"></ion-icon>
+                </div>
+
+                <h3 class="text-caf_noir text-lg uppercase font-semibold my-5">Love It!</h3>
+
+                <p class="text-jet text-sm mb-5 max-h-[80px] overflow-y-auto">
+                  “The linen blazer is my office staple — sharp enough for meetings, relaxed enough for dinner. The tailoring is impeccable and the color is exactly as shown online.”
+                </p>
+
+                <div class="pt-5 flex items-center gap-4 border-t border-solid border-[#1111111a]">
+                  <figure class="img-holder avatar" style="--width: 60px; --height: 60px;">
+                    <img src="./assets/images/avatar-4.jpeg" width="60" height="60" alt="Sofia R." class="img-cover">
+                  </figure>
+
+                  <div>
+                    <p class="text-caf_noir text-sm font-semibold mb-1">Sofia R.</p>
+
+                    <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+                      <p class="text-jet text-xs font-semibold">Item purchased:</p>
+
+                      <a href="#latest" class="text-butterscotch text-xs font-semibold underline flex items-center gap-1">
+                        Linen Tailored Blazer
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+
+          <div
+            class="flex items-center justify-center gap-3 border-t border-t-caf_noir mx-auto md:-order-1 md:mx-0 mx:ms-auto">
+            <button class="arrow-button" aria-label="slide prev" data-prev-btn>
+              <ion-icon name="chevron-back-outline" aria-hidden="true" class="text-papaya_whip font-bold"></ion-icon>
+            </button>
+
+            <button class="arrow-button" aria-label="slide next" data-next-btn>
+              <ion-icon name="chevron-forward-outline" aria-hidden="true" class="text-papaya_whip font-bold"></ion-icon>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="parallax parallax-rem" style="background-image: url('./assets/images/images10.png')"></div>
+
+    <!-- Checkout -->
+    <section id="checkout" class="checkout-section bg-papaya_whip py-12 md:py-16">
+      <div class="container mx-auto px-3 sm:px-7 max-w-xl">
+        <h2 class="text-caf_noir font-primary font-bold text-4xl text-center mb-2 md:text-5xl">Checkout</h2>
+        <p class="text-jet text-center text-sm mb-8">Complete your REM order securely</p>
+
+        <form data-checkout-form class="checkout-form space-y-4">
+          <label class="checkout-field">
+            <span>Full name</span>
+            <input type="text" name="name" required placeholder="Your name" autocomplete="name">
+          </label>
+          <label class="checkout-field">
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@email.com" autocomplete="email">
+          </label>
+          <label class="checkout-field">
+            <span>Phone</span>
+            <input type="tel" name="phone" required placeholder="+91 00000 00000" autocomplete="tel">
+          </label>
+          <label class="checkout-field">
+            <span>Delivery address</span>
+            <textarea name="address" rows="3" required placeholder="Street, city, pin code"></textarea>
+          </label>
+          <p class="checkout-order-total text-caf_noir font-bold text-center py-2">
+            Order total: <span data-checkout-total>$0.00</span>
+          </p>
+          <button type="submit" class="btn btn-gold py-3 px-8 w-full">Place Order</button>
+        </form>
+
+        <div data-checkout-success class="checkout-success hidden">
+          <p class="text-caf_noir font-primary font-bold text-2xl text-center mb-2">Thank you!</p>
+          <p class="text-jet text-center text-sm">Your order has been placed. We will contact you shortly.</p>
+          <button type="button" class="btn btn-text py-3 px-8 mx-auto mt-6 block" data-checkout-again>Shop More</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 
+    - #Footer
+  -->
+
+  <footer id="info">
+    <div class="container mx-auto">
+      <div class="relative px-3 py-12 space-y-6 md:space-y-24 lg:pb-24">
+        <a href="#home" class="logo logo--footer" aria-label="REM home">
+          <img src="./assets/images/logorem.png" loading="lazy" width="320" height="120" alt="REM — Premium and Luxury" class="logo-full">
+        </a>
+
+        <div class="flex flex-wrap gap-y-6 gap-x-20 sm:grid sm:grid-cols-2 md:grid-cols-4 md:gap-x-10">
+          <h3 class="text-caf_noir font-primary font-bold text-4xl md:mt-4">Get in Touch</h3>
+
+          <div>
+            <span class="text-caf_noir font-bold">Mailing Address</span>
+
+            <p>
+               Lucknow, <br> Uttar Pradesh, INDIA
+            </p>
+          </div>
+
+          <div class="mt-auto md:mt-0">
+            <span class="text-caf_noir font-bold">Email Address</span>
+
+            <a href="mailto:prathamgaur2005@gmail.com">
+              prathamgaur2005@gmail.com
+            </a>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 mb-2 md:-mt-10">
+              <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="bg-caf_noir h-7 w-7 grid place-items-center rounded-full group">
+                <ion-icon name="logo-twitter" aria-hidden="true"
+                  class="text-papaya_whip duration-150 group-hover:scale-125"></ion-icon>
+              </a>
+
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="bg-caf_noir h-7 w-7 grid place-items-center rounded-full group">
+                <ion-icon name="logo-facebook" aria-hidden="true"
+                  class="text-papaya_whip duration-150 group-hover:scale-125"></ion-icon>
+              </a>
+
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="bg-caf_noir h-7 w-7 grid place-items-center rounded-full group">
+                <ion-icon name="logo-github" aria-hidden="true"
+                  class="text-papaya_whip duration-150 group-hover:scale-125"></ion-icon>
+              </a>
+
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="bg-caf_noir h-7 w-7 grid place-items-center rounded-full group">
+                <ion-icon name="logo-instagram" aria-hidden="true"
+                  class="text-papaya_whip duration-150 group-hover:scale-125"></ion-icon>
+              </a>
+            </div>
+
+            <span class="text-caf_noir font-bold md:mt-3">Phone Number</span>
+
+            <a href="tel:+91 8737072778">
+              +91 8737072778
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom px-3 py-4 space-y-6">
+        <p>
+          Copyright &copy; REM 2026 | Premium &amp; Luxury — Clothing • Watches • Perfume , made by Pranat Singh
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 
+    - ionicon link
+  -->
+  <button class="back-to-top" aria-label="back to top" data-back-top>
+    <ion-icon name="arrow-up-outline" aria-hidden="true"></ion-icon>
+  </button>
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
